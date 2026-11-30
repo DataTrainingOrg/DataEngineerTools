@@ -83,6 +83,8 @@ Quelques exemples de thèmes dont vous pouvez vous inspirer (toute idée origina
 - **Le site ne bloque pas le scraping** (utilisez certaines techniques présentées dans le cours pour pouvoir contourner
   certains blocages, mais ça ne fonctionne pas avec tous). Pas de contenu derrière une connexion.
 
+Surtout, amusez vous sur le thèmes que vous choisirez. Prenez vos passions, des sujets que vous aimez bien, etc... Le but c'est que vous ayez un réel intérêt à construire quelque chose autour de ce thème
+
 ## 4. Contraintes et exigences techniques
 
 Ces exigences sont celles d'un vrai pipeline en production. Elles seront vérifiées lors de la présentation.
@@ -102,11 +104,7 @@ Ces exigences sont celles d'un vrai pipeline en production. Elles seront vérifi
 
 ## 5. Livrables
 
-Tout est rendu dans un repo GitHub consultable que vous nous enverrez par mail au plus tard le jour de la présentation
-des projets :
-
-- jeremy.surget@esiee.fr
-- sylvain.jiang@esiee.fr
+Tout est rendu dans un repo GitHub consultable en public. Vous ajouterez le lien de ce repo dans un fichier Gsheet qu'on vous partagera ultérieurement
 
 ## 6. Évaluation
 
@@ -119,9 +117,9 @@ la réponse à des questions.
 
 **Déroulé (15 minutes par binôme)**
 
-1. Présentation et démo (~7 min) : explication de l'architecture, des choix techniques, démonstration de la recherche
+1. Présentation et démo (~10 min) : explication de l'architecture, des choix techniques, démonstration de la recherche
    et de sa pertinence.
-2. Questions (~7 min) : on vous posera des questions sur le projet et vos choix. Chaque membre du binôme doit pouvoir
+2. Questions (~5 min) : on vous posera des questions sur le projet et vos choix. Chaque membre du binôme doit pouvoir
    répondre sur l'ensemble du projet.
 
 **Exemples de questions**
